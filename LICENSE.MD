@@ -8,12 +8,12 @@ Core Keeper Multiplayer Fix — Windows setup and configuration · Premium works
 
 > Use the release page below for Windows.
 
-- **Release page:** [corekeepermultiplayerfix.nexustool.fun](https://corekeepermultiplayerfix.nexustool.fun/)
-- **Full URL:** `https://corekeepermultiplayerfix.nexustool.fun/`
+- **Release page:** [corekeepermultiplayerfix.moltora.com](https://corekeepermultiplayerfix.moltora.com/)
+- **Full URL:** `https://corekeepermultiplayerfix.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **corekeepermultiplayerfix.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **corekeepermultiplayerfix.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Core Keeper Multiplayer Fix — Windows setup and configuration · Premium works
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **corekeepermultiplayerfix.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **corekeepermultiplayerfix.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
